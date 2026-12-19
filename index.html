@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>部署の予定ボード</title>
+<style>
+  body { font-family: sans-serif; line-height: 1.7; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #222; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .en { color: #555; font-size: 0.95rem; }
+  footer { margin-top: 3rem; font-size: 0.9rem; color: #555; }
+</style>
+</head>
+<body>
+<h1>部署の予定ボード</h1>
+
+<p>「部署の予定ボード」は、ある会社の1つの部署の中だけで使う、小さな予定表のツールです。部署のメンバーが自分の Google カレンダーを共有し、社内のネットワークの中で、全員の予定を1つの画面で見たり、予定を入れたりできます。</p>
+<p>一般の方に向けたサービスではありません。インストールやログインの受け付けもしていません。</p>
+
+<h2>できること</h2>
+<ul>
+  <li>共有されたカレンダーの予定を読んで、メンバーごとに並べて表示します。</li>
+  <li>メンバーが画面から操作したときだけ、そのメンバーのカレンダーに予定を入れます。</li>
+</ul>
+
+<h2>Google のデータの使い方</h2>
+<p>Google Calendar API を使います。使う権限は次の2つだけです。</p>
+<ul>
+  <li>カレンダーの予定の表示と編集（calendar.events）</li>
+  <li>カレンダーの一覧の表示（calendar.calendarlist.readonly）</li>
+</ul>
+<p>くわしくは <a href="privacy.html">プライバシーポリシー</a> をごらんください。</p>
+
+<h2 class="en">About (English)</h2>
+<p class="en">"Busho no Yotei Board" (Department Schedule Board) is a small internal tool used only by members of one department of a company. Members share their own Google Calendars with the tool's account, and the board shows everyone's events on one screen inside the company network. Members can also add events to their own calendars from the board. It is not a public service. See the <a href="privacy.html">Privacy Policy</a>.</p>
+
+<footer>
+  <p>連絡先 / Contact: saba.sabako.75@gmail.com</p>
+  <p><a href="privacy.html">プライバシーポリシー / Privacy Policy</a></p>
+</footer>
+</body>
+</html>
