@@ -14,10 +14,10 @@
 </head>
 <body>
 <h1>プライバシーポリシー（部署の予定ボード）</h1>
-<p>最終更新日：2026年12月19日</p>
+<p>最終更新日：2026年12月26日</p>
 
 <h2>1. このツールについて</h2>
-<p>「部署の予定ボード」（以下「本ツール」）は、ある会社の1つの部署の中だけで使う予定表のツールです。くわしくは <a href="./">本ツールの説明</a> をごらんください。</p>
+<p>「部署の予定ボード」（以下「本ツール」）は、ある会社の社内だけで使う予定表のツールです。1つまたはいくつかの部署のメンバーの予定をあつかいます。くわしくは <a href="./">本ツールの説明</a> をごらんください。</p>
 
 <h2>2. 使う情報</h2>
 <p>本ツールは Google Calendar API を通じて、次の情報だけを使います。</p>
@@ -29,8 +29,8 @@
 
 <h2>3. 使い道</h2>
 <ul>
-  <li>部署のメンバーの予定を、社内のネットワークの中の画面に表示するため</li>
-  <li>部署の管理者が画面から操作したときに、メンバーのカレンダーに予定を入れる・直す・コピーする・消すため（くりかえしの予定をふくみます）。招待や通知のメールは送りません。</li>
+  <li>カレンダーを共有したメンバーの予定を、部署ごとに、社内のネットワークの中の画面に表示するため</li>
+  <li>本ツールの管理者が画面から操作したときに、メンバーのカレンダーに予定を入れる・直す・コピーする・消すため（くりかえしの予定をふくみます）。招待や通知のメールは送りません。</li>
   <li>消した予定を、「元に戻す」で入れ直すため</li>
 </ul>
 <p>これ以外の目的には使いません。</p>
@@ -38,8 +38,9 @@
 <h2>4. 保存のしかた</h2>
 <ul>
   <li>予定の内容は、表示や操作のために一時的にサーバーのメモリに置くだけで、ファイルやデータベースには保存しません。</li>
-  <li>予定を消したときは、「元に戻す」のために、消す前の予定の内容（件名・日時・場所・説明・色・通知の設定）をサーバーのメモリに置きます。「元に戻す」に使えるのは、消してから30分までです。ファイルには書かず、サーバーを再起動すると消えます。</li>
-  <li>どのメンバーのカレンダーを、どの名前で、どの順番で表示するかの設定（カレンダーのID・表示名・順番）は、社内のサーバーのファイルに、ほかの人が読めない設定で保存します。カレンダーのIDは、ふつうはメンバーの Gmail のアドレスです。</li>
+  <li>予定を消したときは、「元に戻す」のために、消す前の予定の内容（件名・日時・場所・説明・色・通知の設定）をサーバーのメモリに置きます。「元に戻す」に使えるのは、消してから30分までで、時間を過ぎた控えはメモリから消します。ファイルには書かず、サーバーを再起動しても消えます。</li>
+  <li>どのメンバーのカレンダーを、どの名前・部署・順番で表示するかの設定（カレンダーのID・表示名・部署・順番）は、社内のサーバーのファイルに、ほかの人が読めない設定で保存します。カレンダーのIDは、ふつうはメンバーの Gmail のアドレスです。</li>
+  <li>画面で選んだ表示のしかた（期間、表示する部署や人など）は、その端末のブラウザに保存します。予定の内容やカレンダーのIDは、ブラウザに保存しません。</li>
   <li>Google にアクセスするための認証情報は、社内のサーバーに、ほかの人が読めない設定で保存します。</li>
 </ul>
 
@@ -50,8 +51,8 @@
 <h2>6. 共有をやめる・データを消す</h2>
 <ul>
   <li>メンバーは、自分のカレンダーの共有設定で本ツール用のアカウントへの共有を外せば、いつでも本ツールからのアクセスを止められます。</li>
-  <li>本ツールは予定の内容をファイルに保存していないので、共有を外したあとに本ツールの側に残る予定のデータはありません。「元に戻す」のための控えもメモリにだけあり、サーバーを再起動すると消えます。</li>
-  <li>表示するメンバーの設定（カレンダーのID・表示名・順番）は、管理者が消すまでサーバーに残ります。消してほしいときは、下の連絡先に連絡してください。</li>
+  <li>本ツールは予定の内容をファイルに保存していないので、共有を外したあとに本ツールの側に残る予定のデータはありません。「元に戻す」のための控えもメモリにだけあり、30分を過ぎるか、サーバーを再起動すると消えます。</li>
+  <li>表示するメンバーの設定（カレンダーのID・表示名・部署・順番）は、管理者が消すまでサーバーに残ります。消してほしいときは、下の連絡先に連絡してください。</li>
 </ul>
 
 <h2>7. このポリシーの変更</h2>
@@ -62,14 +63,14 @@
 
 <h2 class="en">Privacy Policy (English summary)</h2>
 <div class="en">
-<p>Last updated: December 19, 2026</p>
-<p>Busho no Yotei Board ("the tool") is a small internal tool used only by members of one department of a company.</p>
+<p>Last updated: December 26, 2026</p>
+<p>Busho no Yotei Board ("the tool") is a small internal tool used only inside one company. It handles the schedules of members of one or more departments.</p>
 <p><strong>Data accessed:</strong> Through the Google Calendar API, the tool accesses only the list of calendars shared with the tool's Google account (name, ID, access role) and the events in those calendars. It does not access email, contacts, Drive, or any other Google data.</p>
-<p><strong>Use:</strong> The data is used only to display department members' schedules on a screen inside the company network; to add, edit, copy, or delete events (including recurring events) in members' calendars when the department manager does so on the screen; and to restore a deleted event with "Undo". No invitation or notification emails are sent.</p>
-<p><strong>Storage:</strong> Event data is held only temporarily in server memory for display and operations, and is not written to files or databases. When an event is deleted, a copy of its content (title, time, location, description, color, reminder settings) is kept in server memory so that it can be restored with "Undo"; Undo can be used for up to 30 minutes after deletion. The copy is not written to files and is cleared when the server restarts. The settings for which members' calendars to show, under which names and in which order (calendar ID, display name, order) are stored in a file on an internal server with restricted access; a calendar ID is usually the member's Gmail address. Credentials for accessing Google are stored on an internal server with restricted access.</p>
+<p><strong>Use:</strong> The data is used only to display the schedules of members who shared their calendars, by department, on a screen inside the company network; to add, edit, copy, or delete events (including recurring events) in members' calendars when the tool's administrator does so on the screen; and to restore a deleted event with "Undo". No invitation or notification emails are sent.</p>
+<p><strong>Storage:</strong> Event data is held only temporarily in server memory for display and operations, and is not written to files or databases. When an event is deleted, a copy of its content (title, time, location, description, color, reminder settings) is kept in server memory so that it can be restored with "Undo"; Undo can be used for up to 30 minutes after deletion, and expired copies are removed from memory. The copy is not written to files and is also cleared when the server restarts. The settings for which members' calendars to show, under which names, departments and order (calendar ID, display name, department, order) are stored in a file on an internal server with restricted access; a calendar ID is usually the member's Gmail address. Display choices made on the screen (period, departments and people to show, and so on) are saved in the browser of that device; event content and calendar IDs are not saved in the browser. Credentials for accessing Google are stored on an internal server with restricted access.</p>
 <p><strong>Sharing:</strong> Data received from Google is not sold or transferred to third parties, and is not used for advertising or for training AI or machine learning models.</p>
 <p>The tool's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<p><strong>Stopping access:</strong> Members can stop the tool's access at any time by removing the tool's account from their calendar sharing settings. Because event data is not written to files, no event data remains with the tool afterwards; Undo copies exist only in memory and are cleared when the server restarts. The member display settings (calendar ID, display name, order) remain on the server until the administrator deletes them. To ask for them to be deleted, use the contact below.</p>
+<p><strong>Stopping access:</strong> Members can stop the tool's access at any time by removing the tool's account from their calendar sharing settings. Because event data is not written to files, no event data remains with the tool afterwards; Undo copies exist only in memory and are cleared after 30 minutes or when the server restarts. The member display settings (calendar ID, display name, department, order) remain on the server until the administrator deletes them. To ask for them to be deleted, use the contact below.</p>
 <p><strong>Contact:</strong> saba.sabako.75@gmail.com</p>
 </div>
 
